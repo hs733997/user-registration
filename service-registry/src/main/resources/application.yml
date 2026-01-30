@@ -1,0 +1,8 @@
+#check application.properties file also
+
+server:
+  port: 8761  #default port for eureka server is 8761
+
+spring:
+  application:
+    name: service-registry

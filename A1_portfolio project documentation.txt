@@ -1,0 +1,13 @@
+1.User Registration: Allow users to register for an account by providing their details and securely storing them in the database.
+    The Authentication Service can handle this use case.
+
+2.User Login: Enable users to log in with their credentials. The Authentication Service validates the credentials,
+    generates an access token, and returns it to the client.
+
+3.Product Retrieval: When a user selects a product from the list, the front-end application sends a request to the
+    Product Service to retrieve product details from the database.
+
+4.Price Retrieval: When the user clicks on the “check current price” button, the front-end application sends a request
+    to the Price Service, which retrieves the current price for the selected product from the database and returns it to the client.
+
+So, let’s get started!
